@@ -1,9 +1,9 @@
 {
   "name": "pixly",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Host and manage Minecraft servers on Pixly.",
   "author": {
-    "name": "Pixly",
+    "name": "Wroud Foundation LLC",
     "url": "https://pixly.gg"
   },
   "homepage": "https://pixly.gg",
@@ -20,10 +20,10 @@
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Pixly",
-    "shortDescription": "Host Minecraft servers",
-    "longDescription": "Pixly is a Minecraft server host. This plugin manages the Minecraft servers in your Pixly account: create a server, start or stop it, change its settings, mods and plugins, read the console, and create or restore backups. Servers sleep when nobody is playing and wake when a player joins.",
-    "developerName": "Pixly",
-    "category": "Productivity",
+    "shortDescription": "Server hosting for Minecraft",
+    "longDescription": "Pixly hosts game servers for Minecraft. This plugin manages the servers in your Pixly account: create a server, start or stop it, change its settings, mods and plugins, read the console, and create or restore backups. Servers sleep when nobody is playing and wake when a player joins. Pixly is operated by Wroud Foundation LLC.",
+    "developerName": "Wroud Foundation LLC",
+    "category": "Developer Tools",
     "capabilities": [
       "Read",
       "Write"
@@ -34,7 +34,7 @@
     "termsOfServiceURL": "https://pixly.gg/legal/terms/",
     "defaultPrompt": [
       "List my Pixly servers and tell me which ones are running.",
-      "Create a Paper survival server called Weekend SMP.",
+      "Create a survival server called Weekend SMP for players in Germany.",
       "Back up my server, then show me its latest console output."
     ],
     "brandColor": "#EA9058",

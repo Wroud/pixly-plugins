@@ -1,10 +1,10 @@
 {
   "name": "pixly",
   "displayName": "Pixly",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Host and manage Minecraft servers on Pixly.",
   "author": {
-    "name": "Pixly",
+    "name": "Wroud Foundation LLC",
     "url": "https://pixly.gg"
   },
   "homepage": "https://pixly.gg",

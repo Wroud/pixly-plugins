@@ -192,7 +192,7 @@ describe("marketplace", () => {
         ),
       );
       assert.ok(entry.policy.authentication);
-      assert.ok(entry.category);
+      assert.equal(entry.category, entryManifest.interface.category);
     }
   });
 });

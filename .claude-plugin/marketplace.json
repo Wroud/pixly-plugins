@@ -2,7 +2,7 @@
   "name": "pixly",
   "description": "Pixly's plugin for hosting and managing Minecraft servers from Claude.",
   "owner": {
-    "name": "Pixly",
+    "name": "Wroud Foundation LLC",
     "url": "https://pixly.gg"
   },
   "plugins": [
