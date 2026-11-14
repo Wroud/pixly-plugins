@@ -40,6 +40,7 @@ Call `listServers` first and refer to servers by the name the user knows. Use th
 Ask the user to confirm, naming the server, before any of these:
 
 - `deleteServer`, `resetServer`, `restoreBackup`, `deleteBackup`, `deleteAsset`, `deleteModpack`
+- `completeAssetUploads` when an uploaded file has the same name as a mod, plugin or datapack already on the server, because it replaces that file
 - stopping or restarting a server that has players online
 - an `updateServer` call that changes the server type or Minecraft version
 
