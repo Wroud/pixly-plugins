@@ -39,8 +39,7 @@
     ],
     "brandColor": "#EA9058",
     "composerIcon": "./assets/composer-icon.svg",
-    "logo": "./assets/logo.png",
-    "screenshots": []
+    "logo": "./assets/logo.png"
   },
   "extensions": {
     "com.openai": {

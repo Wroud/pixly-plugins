@@ -142,10 +142,10 @@ describe("OpenAI listing limits", () => {
         assert.ok(width >= MIN_ICON_PX && width <= MAX_IMAGE_PX, key);
       }
     }
-    for (const screenshot of listing.screenshots) {
-      const { width, height } = checkedImage(screenshot);
-      assert.ok(width <= MAX_IMAGE_PX && height <= MAX_IMAGE_PX, screenshot);
-    }
+  });
+
+  test("the listing declares no screenshots, which the portal rejects", () => {
+    assert.ok(!("screenshots" in listing));
   });
 
   test("PNG assets carry no metadata chunks", () => {
