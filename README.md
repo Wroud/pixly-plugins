@@ -31,7 +31,9 @@ Then enable `pixly@pixly` in the plugin list.
 
 ## Sign-in and permissions
 
-The first time a tool needs your account, you sign in to Pixly in the browser and approve access. Every action then runs as you, on your servers only. Before deleting, resetting or restoring, the assistant asks you to name the exact server or backup. The tools cannot add funds or change plans; for those, the assistant links you to your [Pixly dashboard](https://pixly.gg/dashboard/).
+The first time a tool needs your account, you sign in to Pixly in the browser and approve access. Every action then runs as you, on your servers only. Before deleting, resetting or restoring, the assistant asks you to name the exact server or backup.
+
+The assistant can change player access and operator privileges, publish player names and stats on a public hub, send files to Pixly, overwrite worlds and permanently delete servers and backups. Running servers use your Pixly balance. See [what the tools can change](plugins/pixly/README.md#what-the-tools-can-change). The tools cannot add funds or change plans; for those, the assistant links you to your [Pixly dashboard](https://pixly.gg/dashboard/).
 
 ## Development
 

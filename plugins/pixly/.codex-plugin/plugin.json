@@ -1,7 +1,7 @@
 {
   "name": "pixly",
-  "version": "0.1.1",
-  "description": "Host and manage Minecraft servers on Pixly.",
+  "version": "0.1.2",
+  "description": "Create, update, delete and manage Minecraft servers, player access, mods and backups on Pixly.",
   "author": {
     "name": "Wroud Foundation LLC",
     "url": "https://pixly.gg"
